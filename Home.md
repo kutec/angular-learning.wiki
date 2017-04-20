@@ -1,1 +1,1 @@
-Welcome to the angular-learning wiki!
+1. [Simple Search Functionality with Reset Icon](/angular-learning/search-with-reset-icon)
